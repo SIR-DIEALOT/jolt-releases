@@ -199,8 +199,8 @@ footer a{color:var(--blue)}
 
 <section class="price" id="price-box">
   <h2>Price</h2>
-  <span id="price" class="num">Free</span>
-  <p id="priceNote">Free while Jolt is in early testing. It may become paid later.</p>
+  <span id="price" class="num">$4.99</span>
+  <p id="priceNote">One payment, after a 7-day free trial. Sales open soon.</p>
   <div class="row" style="margin-top:22px"><a class="btn main" data-dl>Download</a><a class="btn buy">Buy Jolt</a></div>
 </section>
 
@@ -210,7 +210,14 @@ footer a{color:var(--blue)}
   <details><summary>Why does it need permissions?</summary><p>Accessibility lets Jolt run actions and keys. Music, calendar and folders each ask separately, and you can say no.</p></details>
   <details><summary>What leaves my Mac?</summary><p>There is no analytics or account. Jolt contacts GitHub to check for updates and may look up album artwork online. Clipboard history is off until you turn it on and isn’t saved to disk.</p></details>
   <details><summary>How do updates work?</summary><p>Jolt tells you when there’s a new version. Install it from Settings, then Updates.</p></details>
-  <details id="refunds" hidden><summary>Can I get a refund?</summary><p>Yes, within 14 days of buying.</p></details>
+  <details id="refunds"><summary>Can I get a refund?</summary><p>Yes, within 14 days of buying.</p></details>
+</section>
+<section id="legal">
+  <h2>Policies and contact</h2>
+  <details><summary>Terms of use</summary><p>One Jolt licence costs $4.99, paid once, and can be activated on up to 2 Macs you own. Don’t share or resell your key. Jolt is provided as it is: we fix bugs as we can but can’t promise it will be error free. Payments are handled by Dodo Payments.</p></details>
+  <details><summary>Refund policy</summary><p>Ask within 14 days of buying and you’ll get your money back. The licence key is then switched off.</p></details>
+  <details><summary>Privacy policy</summary><p>Jolt has no analytics. Your files, notes, clipboard and settings stay on your Mac. It contacts GitHub for updates and may look up album artwork online. To check a bought licence it sends the key and your Mac’s name to Dodo Payments, which also processes your purchase details.</p></details>
+  <details open><summary>Contact</summary><p id="contact"><a href="https://github.com/SIR-DIEALOT/jolt-releases/issues">Open a support request</a></p></details>
 </section>
 </main>
 <footer><div class="wrap">Jolt · <a href="https://github.com/SIR-DIEALOT/jolt-releases/issues">Get help or report a bug</a></div></footer>
@@ -218,13 +225,13 @@ footer a{color:var(--blue)}
 <script>
 // Paste your Dodo Payments checkout link between the quotes when you're ready to sell.
 const BUY_URL = "";
+const EMAIL = "your@email.com";
+if (EMAIL) document.getElementById("contact").innerHTML = '<a href="mailto:' + EMAIL + '">' + EMAIL + '</a>';
 const DL = "https://github.com/SIR-DIEALOT/jolt-releases/releases/latest/download/Jolt.dmg";
 document.querySelectorAll("[data-dl]").forEach(a => a.href = DL);
 document.querySelectorAll(".buy").forEach(b => { if (BUY_URL) b.href = BUY_URL; else b.hidden = true; });
 if (BUY_URL) {
-  document.getElementById("price").textContent = "$12";
-  document.getElementById("priceNote").textContent = "Pay once. 7-day free trial.";
-  document.getElementById("refunds").hidden = false;
+  document.getElementById("priceNote").textContent = "One payment, after a 7-day free trial.";
 }
 
 const screen_ = document.getElementById("screen"), view = document.querySelector(".view"), beats = [...document.querySelectorAll(".beat")];
