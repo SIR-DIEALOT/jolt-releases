@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jolt: shake your mouse, get things done</title>
+<meta name="description" content="A Mac app: a shake-to-open ring, a file tray and a pill at the top of your screen.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef0f7;--card:#fff;--ink:#10142a;--soft:#545a75;--blue:#1c3bb8}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0b0d17;--card:#151929;--ink:#eef0fa;--soft:#a3a9c4;--blue:#6d8bff}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:960px;margin:auto;padding:0 20px}
+h1,h2,h3{font-family:"Bricolage Grotesque",-apple-system,sans-serif;line-height:1.08}
+h1{font-size:clamp(44px,8vw,84px);letter-spacing:-.03em}
+h2{font-size:32px;margin-bottom:20px}
+section{padding:56px 0}
+p{color:var(--soft)}
+.hero{text-align:center;padding-top:0}
+.pill{width:min(420px,100%);margin:0 auto 56px;background:#000;color:#fff;border:2px solid #1c3bb8;border-top:0;border-radius:0 0 28px 28px;padding:14px 18px;display:flex;gap:12px;align-items:center;text-align:left;font-size:13px}
+.art{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,#7c3aed,#22d3ee);flex:none}
+.pill span{margin-left:auto;letter-spacing:10px}
+.hero p{font-size:20px;max-width:34em;margin:18px auto 30px}
+.btn{display:inline-block;padding:14px 26px;border-radius:99px;font-weight:600;text-decoration:none;border:2px solid var(--blue);color:var(--ink);margin:4px}
+.btn.main{background:#1c3bb8;border-color:#1c3bb8;color:#fff}
+.btn[aria-disabled]{opacity:.55}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #22d3ee;outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border-radius:22px;padding:24px}
+.card h3{font-size:21px;margin-bottom:8px}
+.price{text-align:center}
+.price strong{font:800 64px "Bricolage Grotesque",sans-serif;display:block}
+details{background:var(--card);border-radius:16px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:8px}
+a{color:var(--blue)}
+footer{padding:30px 0 50px;text-align:center;font-size:14px;color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+  <div class="pill" aria-hidden="true"><div class="art"></div><div><b>Now playing</b><br>Controls, files and timers</div><span>⏮⏯⏭</span></div>
+  <h1>Shake.<br>Pick. Done.</h1>
+  <p>Jolt gives your Mac a ring of actions wherever your pointer is, plus a handy pill at the top of the screen.</p>
+  <a class="btn main" href="https://github.com/SIR-DIEALOT/jolt-releases/releases/latest/download/Jolt.dmg">Download for Mac</a>
+  <a class="btn buy">Buy Jolt</a>
+  <p style="font-size:14px;margin-top:12px">Needs macOS 13 or later.</p>
+</section>
+
+<section>
+  <h2>What it does</h2>
+  <div class="grid">
+    <div class="card"><h3>The shake ring</h3><p>Shake the mouse to open your apps and actions. Make your own rings and submenus.</p></div>
+    <div class="card"><h3>A tray for files</h3><p>Shake while dragging to park files, then drop them where you need them or AirDrop them.</p></div>
+    <div class="card"><h3>The pill</h3><p>Music, calendar, timer, calculator, notes and your folders, arranged the way you like.</p></div>
+    <div class="card"><h3>Your music</h3><p>Song info and controls for Apple Music and Spotify, with play and skip for other players.</p></div>
+    <div class="card"><h3>Shortcuts and shapes</h3><p>Draw a shape or press a key to run an action.</p></div>
+    <div class="card"><h3>Extras</h3><p>Colour picker, screenshots, keep-awake, clipboard history and an auto clicker.</p></div>
+  </div>
+</section>
+
+<section class="price card">
+  <h2>Price</h2>
+  <strong id="price">Free</strong>
+  <p id="priceNote">Free while Jolt is in early testing.</p>
+  <p style="margin-top:18px"><a class="btn buy">Buy Jolt</a></p>
+</section>
+
+<section>
+  <h2>Questions</h2>
+  <details><summary>macOS says it can’t open Jolt</summary><p>Try to open it once, then go to System Settings, Privacy &amp; Security, and click Open Anyway. Jolt isn’t notarised by Apple yet.</p></details>
+  <details><summary>Why does it ask for permissions?</summary><p>Accessibility lets Jolt run actions and keys. Other prompts appear when you use music, calendar or folders. You can say no and use the rest.</p></details>
+  <details><summary>What data leaves my Mac?</summary><p>Jolt has no analytics or account. It contacts GitHub to check for updates and may look up album artwork online. Clipboard history is off until you turn it on and is never saved to disk.</p></details>
+  <details id="refunds" hidden><summary>Can I get a refund?</summary><p>Yes, within 14 days of buying.</p></details>
+</section>
+
+<footer>Jolt · <a href="https://github.com/SIR-DIEALOT/jolt-releases/issues">Get help or report a bug</a></footer>
+</main>
+<script>
+// Paste your Dodo Payments checkout link between the quotes when you're ready to sell.
+const BUY_URL = "";
+document.querySelectorAll(".buy").forEach(b => {
+  if (BUY_URL) b.href = BUY_URL;
+  else { b.textContent = "Buying opens soon"; b.setAttribute("aria-disabled", "true"); }
+});
+if (BUY_URL) {
+  document.getElementById("price").textContent = "$12";
+  document.getElementById("priceNote").textContent = "Pay once. 7-day free trial.";
+  document.getElementById("refunds").hidden = false;
+}
+</script>
+</body>
+</html>
