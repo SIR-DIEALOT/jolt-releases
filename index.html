@@ -192,7 +192,7 @@ footer a{color:var(--blue)}
   <h2>Ready in three steps</h2>
   <div class="steps">
     <div><span class="num">1</span><p>Open the download and drag Jolt into Applications.</p></div>
-    <div><span class="num">2</span><p>If macOS blocks it, go to System Settings, Privacy &amp; Security, then Open Anyway.</p></div>
+    <div><span class="num">2</span><p>Open Jolt once. macOS will block it. Go to System Settings, Privacy &amp; Security, scroll down, click Open Anyway and confirm. <a href="#why" onclick="document.getElementById('why').open=true">Why?</a></p></div>
     <div><span class="num">3</span><p>Allow Accessibility, then give your mouse a shake.</p></div>
   </div>
 </section>
@@ -206,18 +206,16 @@ footer a{color:var(--blue)}
 
 <section id="faq">
   <h2>Questions</h2>
-  <details><summary>Why does macOS warn me?</summary><p>Jolt isn’t notarised by Apple yet, so macOS asks you to confirm before opening it the first time.</p></details>
+  <details id="why"><summary>Why does macOS block Jolt the first time?</summary><p>Apple only lets apps open without this step if the developer pays for its Developer Program (99 US dollars a year) and sends each version to Apple to be checked. Jolt is made by an independent developer who hasn’t joined yet, so it has no Apple Developer ID and hasn’t been checked by Apple.</p><p>That is why you have to approve it yourself. Only do this if you downloaded Jolt from this website. If you aren’t comfortable, don’t install it.</p></details>
   <details><summary>Why does it need permissions?</summary><p>Accessibility lets Jolt run actions and keys. Music, calendar and folders each ask separately, and you can say no.</p></details>
   <details><summary>What leaves my Mac?</summary><p>There is no analytics or account. Jolt contacts GitHub to check for updates and may look up album artwork online. Clipboard history is off until you turn it on and isn’t saved to disk.</p></details>
   <details><summary>How do updates work?</summary><p>Jolt tells you when there’s a new version. Install it from Settings, then Updates.</p></details>
-  <details id="refunds"><summary>Can I get a refund?</summary><p>Yes, within 14 days of buying.</p></details>
 </section>
 <section id="legal">
   <h2>Policies and contact</h2>
   <details><summary>Terms of use</summary><p>One Jolt licence costs $4.99, paid once, and can be activated on up to 2 Macs you own. Don’t share or resell your key. Jolt is provided as it is: we fix bugs as we can but can’t promise it will be error free. Payments are handled by Dodo Payments.</p></details>
-  <details><summary>Refund policy</summary><p>Ask within 14 days of buying and you’ll get your money back. The licence key is then switched off.</p></details>
   <details><summary>Privacy policy</summary><p>Jolt has no analytics. Your files, notes, clipboard and settings stay on your Mac. It contacts GitHub for updates and may look up album artwork online. To check a bought licence it sends the key and your Mac’s name to Dodo Payments, which also processes your purchase details.</p></details>
-  <details open><summary>Contact</summary><p id="contact"><a href="https://github.com/SIR-DIEALOT/jolt-releases/issues">Open a support request</a></p></details>
+  <details open><summary>Contact</summary><p id="contact"><a href="mailto:aarushn3011@gmail.com">aarushn3011@gmail.com</a></p></details>
 </section>
 </main>
 <footer><div class="wrap">Jolt · <a href="https://github.com/SIR-DIEALOT/jolt-releases/issues">Get help or report a bug</a></div></footer>
@@ -225,7 +223,7 @@ footer a{color:var(--blue)}
 <script>
 // Paste your Dodo Payments checkout link between the quotes when you're ready to sell.
 const BUY_URL = "";
-const EMAIL = "your@email.com";
+const EMAIL = "aarushn3011@gmail.com";
 if (EMAIL) document.getElementById("contact").innerHTML = '<a href="mailto:' + EMAIL + '">' + EMAIL + '</a>';
 const DL = "https://github.com/SIR-DIEALOT/jolt-releases/releases/latest/download/Jolt.dmg";
 document.querySelectorAll("[data-dl]").forEach(a => a.href = DL);
