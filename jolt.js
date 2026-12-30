@@ -32,10 +32,12 @@
   if (BUY_URL) {
     try {
       const url = new URL(BUY_URL);
-      if (url.protocol === 'https:' && !url.username && !url.password &&
-          !/(^|[.-])(sandbox|test)([.-]|$)/i.test(url.hostname)) {
-        one('.buy').href=url.href;
-        one('.buy').hidden=false;
+      if (url.origin === 'https://checkout.dodopayments.com' && !url.username && !url.password && /^[/]buy[/]pdt_[a-z0-9]+[/]?$/i.test(url.pathname)) {
+        all('.buy').forEach(b=>{
+          b.href=url.href;
+          b.removeAttribute('aria-disabled');
+          b.textContent=b.closest('nav')?'Buy':'Buy · $4.99';
+        });
         one('#pricing-note').textContent='Try every feature free for 7 days. Pay once to keep Jolt.';
       }
     } catch { /* Keep the trial download visible with no purchase link. */ }

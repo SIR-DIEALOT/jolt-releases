@@ -409,3 +409,8 @@ dialog p+p{margin-top:12px}
 footer.frame,footer .policy-links{flex-wrap:wrap;gap:18px 26px}
 .price .instructions{display:inline-block;margin-inline:5px}
 @media(max-width:560px){footer.frame{align-items:flex-start;flex-direction:column}footer .policy-links{display:grid;grid-template-columns:1fr 1fr;gap:16px}.helpdesk{padding-block:36px}}
+
+.buy[aria-disabled]{cursor:default;box-shadow:none;background:#edf0f6;color:#465064}
+nav .buy.btn{padding-inline:13px;white-space:nowrap}
+@media(max-width:1000px){nav .nav-actions [data-dl]{display:none}}
+@media(max-width:370px){.hero-copy .calls .btn{padding-inline:9px}}
