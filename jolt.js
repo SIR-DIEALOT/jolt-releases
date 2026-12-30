@@ -51,15 +51,6 @@
     if (e.key==='Escape' && nav.classList.contains('open')) { toggleMenu(false); menu.focus(); }
   });
   document.addEventListener('focusin',e=>{ if (!header.contains(e.target)) toggleMenu(false); });
-  all('dialog').forEach(d=>{
-    one('.close',d).onclick=()=>d.close();
-    d.addEventListener('click',e=>{
-      if(e.target!==d)return;
-      const r=d.getBoundingClientRect();
-      if(e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom)d.close();
-    });
-  });
-  all('[data-policy]').forEach(b=>b.onclick=()=>one('#'+b.dataset.policy).showModal());
   const installation=one('#install');
   one('.instructions').addEventListener('click',()=>{ installation.open=true; });
   if(location.hash==='#install') installation.open=true;

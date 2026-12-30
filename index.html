@@ -9,7 +9,7 @@
   <link rel="icon" href="media/icon.png">
   <link rel="preload" href="media/Inter_700Bold.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="media/alps.webp" as="image">
-  <link rel="stylesheet" href="jolt.css?v=tools">
+  <link rel="stylesheet" href="jolt.css?v=review1">
   <noscript>
     <style>
       .instrument,.steps,.studio,.swatch,.personalise fieldset,.rail,#menu,footer button,.testpad{display:none}
@@ -76,7 +76,7 @@
           <a class="btn dark" data-dl href="https://github.com/SIR-DIEALOT/jolt-releases/releases/latest/download/Jolt.dmg"><svg aria-hidden="true"><use href="#apple"/></svg>Download for Mac</a>
           <a class="btn frost" href="#tools">All features</a>
         </div>
-        <p class="terms">7-day free trial <span>·</span> $4.99 once <span>·</span> macOS 13+</p>
+        <p class="terms">7-day free trial <span>·</span> US $4.99 once <span>·</span> macOS 13+</p>
       </div>
       <div class="instrument">
         <div class="halo"></div>
@@ -230,17 +230,18 @@
       <img src="media/icon.png" width="106" height="106" alt="">
       <h2>One payment<span>.</span></h2>
       <p class="dollars">$4.99</p>
-      <p id="pricing-note">Try every feature free for 7 days. Sales open soon.</p>
+      <p id="pricing-note">Try every feature free for 7 days. The trial ends without a charge. Checkout is not open yet.</p>
       <div class="calls">
         <a data-dl class="btn dark" href="https://github.com/SIR-DIEALOT/jolt-releases/releases/latest/download/Jolt.dmg"><svg><use href="#apple"/></svg>Download for Mac</a>
         <a class="buy btn frost" hidden>Buy Jolt</a>
       </div>
-      <a class="instructions" href="#install">How to install Jolt</a>
+      <a class="instructions" href="#install">How to install Jolt</a> <span aria-hidden="true"> · </span> <a class="instructions" href="refunds.html">5-day refund policy</a>
     </div>
   </section>
   <section class="frame questions" id="faq">
     <div><h2>Questions?</h2><p><a href="https://github.com/SIR-DIEALOT/jolt-releases/issues">Get help or report a bug</a></p></div>
     <div class="answers">
+      <details><summary>How do I request a refund?</summary><p>Request a refund within 5 days of purchase. We review each request individually. <a href="refunds.html">Read the policy and request a refund</a> using your Dodo Payments receipt.</p></details>
       <details id="install"><summary>How do I install Jolt?</summary><p>Open the downloaded DMG and drag Jolt to Applications. Open it from there. The first launch walks you through permissions and lets you adjust how much movement opens your ring. Jolt runs from the menu bar on macOS 13 or later.</p></details>
       <details id="why"><summary>Why might macOS show a warning?</summary><p>This build uses local signing and hasn’t been notarized by Apple. Check that you downloaded the expected release and trust the developer before you open it. If you’re unsure, leave it closed and contact support.</p></details>
       <details><summary>Can I use a trackpad or keyboard?</summary><p>Move the pointer side to side with your trackpad or assign a hotkey in Settings. You can also draw a shape while holding Control and Option to run an action.</p></details>
@@ -250,17 +251,20 @@
       <details><summary>How do I get updates?</summary><p>When a release is available, Jolt lets you know. Open Settings and choose Updates to check and install it.</p></details>
     </div>
   </section>
+  <section class="frame helpdesk" aria-labelledby="billing">
+    <div><h2 id="billing">Purchase support</h2><p>Jolt for macOS 13+ is a digital download. After purchase, use your licence key in Jolt Settings. There is no recurring charge.</p>
+    <p>You have 5 days from purchase to request a refund. We review each request individually. For help with your licence or a payment, email <a id="contact" href="mailto:aarushn3011@gmail.com">aarushn3011@gmail.com</a>.</p></div>
+    <a class="btn dark" href="refunds.html">Request a refund ↗</a>
+  </section>
 </main>
 <footer class="frame">
   <a class="logo" href="#top"><img alt="" width="34" height="34" src="media/icon.png">Jolt</a>
-  <div><button data-policy="privacy">Privacy</button><button data-policy="terms">Terms</button><a id="contact" href="mailto:aarushn3011@gmail.com">Contact</a></div>
+  <div class="policy-links"><a href="refunds.html">Refund policy</a><a href="terms.html">Terms of service</a><a href="privacy.html">Privacy policy</a><a href="contact.html">Contact</a></div>
 </footer>
-<dialog id="privacy"><button class="close" aria-label="Close"><svg><use href="#close"/></svg></button><h2>Privacy</h2><p>Jolt has no analytics. Your files, notes, clipboard and settings stay on your Mac. Clipboard history is off by default and isn’t saved to disk. Jolt checks GitHub for updates and may look up album artwork online.</p><p>To activate a purchased licence, Jolt sends the key and your Mac’s name to Dodo Payments. Dodo Payments also processes purchases.</p></dialog>
-<dialog id="terms"><button class="close" aria-label="Close"><svg><use href="#close"/></svg></button><h2>Terms of use</h2><p>A Jolt licence costs $4.99, paid once, and covers up to two Macs you own. Don’t share or resell your key. Dodo Payments handles purchases.</p><p>Jolt is provided as is. We fix bugs as we can but can’t guarantee it will be error-free.</p></dialog>
 <script>
 const BUY_URL = "";
 const EMAIL = "aarushn3011@gmail.com";
 </script>
-<script defer src="jolt.js?v=tools"></script>
+<script defer src="jolt.js?v=review1"></script>
 </body>
 </html>
